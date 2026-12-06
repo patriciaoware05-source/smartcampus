@@ -1,0 +1,8 @@
+/*
+ * assets/css/style.css
+ * Small custom styles on top of Bootstrap.
+ */
+body { background-color: #f5f7fb; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.card { border: 0; }
+.navbar-brand { letter-spacing: 0.2px; }
